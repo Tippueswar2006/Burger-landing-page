@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger King — The Flame-Grilled Experience</title>
+  <!-- STATS START -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&display=swap" rel="stylesheet" />
+  <!-- STATS END -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="hero-nav" id="hero-nav">
+    <a href="#hero" class="nav-brand" id="nav-brand">
+      <img src="images/logo-burger-king.png" alt="" class="nav-logo" />
+      <span class="nav-name">Burger King</span>
+    </a>
+    <div class="nav-links">
+      <a href="#hero" class="nav-link">Menu</a>
+      <a href="#layers" class="nav-link">Layers</a>
+      <a href="#sear" class="nav-link">The Sear</a>
+      <a href="#portfolio" class="nav-link">Gallery</a>
+    </div>
+    <div class="nav-actions">
+      <a href="#visit" class="btn btn-pill nav-order">Order Now</a>
+      <button class="btn btn-icon nav-cart" aria-label="Shopping cart">🛒</button>
+    </div>
+  </nav>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- ===== CHAPTER 0 — LOGO COVER (CINEMA REVEAL) (START) ===== -->
+      <section id="logo-cover" class="chapter chapter-logo-cover" aria-hidden="false">
+        <div class="cover-bg" aria-hidden="true"></div>
+        <div class="cover-film-grain" aria-hidden="true"></div>
+
+        <div class="cover-reveal-wrap">
+          <div class="cover-light-line" aria-hidden="true"></div>
+          <div class="cover-lens-flare" aria-hidden="true"></div>
+
+          <div class="cover-curtain-wrap">
+            <div class="cover-curtain cover-curtain-top" aria-hidden="true"></div>
+            <div class="cover-curtain cover-curtain-bottom" aria-hidden="true"></div>
+
+            <div class="cover-logo-mask">
+              <img src="images/cover-reveal.webp" alt="Burger King — The Flame-Grilled Experience" class="cover-logo" id="cover-logo" />
+              <div class="cover-shimmer" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="cover-est">EST. 1954</div>
+          <div class="cover-tagline">THE FLAME-GRILLED EXPERIENCE</div>
+        </div>
+
+        <div class="cover-scroll-hint" id="cover-scroll-hint" aria-hidden="true">
+          <span class="cover-scroll-text">Scroll</span>
+          <div class="cover-scroll-line"></div>
+        </div>
+      </section>
+      <!-- ===== CHAPTER 0 — LOGO COVER (CINEMA REVEAL) (END) ===== -->
+
+      <!-- ===== CHAPTER 1 — HERO (START) ===== -->
+      <section id="hero" class="chapter chapter-hero">
+        <div class="hero-stage-wrap" aria-hidden="true">
+          <img src="images/hero-bg-burger.webp" alt="" class="hero-stage-img" id="hero-burger" />
+        </div>
+
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="hero-badge">🔥 #1 Burger Spot in Town</span>
+            <h1 class="hero-headline">
+              <span class="hero-line">Taste The</span>
+              <span class="hero-line hero-line-accent">Perfect</span>
+              <span class="hero-line hero-line-accent">Burger</span>
+            </h1>
+            <p class="hero-lede">
+              Freshly grilled, loaded with flavor, and made with love. Experience the burger everyone's talking about.
+            </p>
+            <div class="hero-cta">
+              <a href="#layers" class="btn btn-gradient">Order Now</a>
+              <a href="#portfolio" class="btn btn-glass">View Menu</a>
+            </div>
+          </div>
+
+          <div class="hero-features">
+            <div class="feat">
+              <span class="feat-icon">🚚</span>
+              <div>
+                <strong>Fast Delivery</strong>
+                <span>At your doorstep</span>
+              </div>
+            </div>
+            <div class="feat-divider" aria-hidden="true"></div>
+            <div class="feat">
+              <span class="feat-icon">🌿</span>
+              <div>
+                <strong>Fresh Ingredients</strong>
+                <span>100% Natural</span>
+              </div>
+            </div>
+            <div class="feat-divider" aria-hidden="true"></div>
+            <div class="feat">
+              <span class="feat-icon">⭐</span>
+              <div>
+                <strong>4.9 Rating</strong>
+                <span>From 10K+ Customers</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Large faint circle glow behind the burger -->
+          <div class="hero-glow" aria-hidden="true"></div>
+        </div>
+
+        <!-- Mayo fall canvas overlay -->
+        <canvas id="mayo-canvas" class="mayo-canvas" aria-label="Mayonnaise pouring animation" role="img"></canvas>
+
+        <div class="hero-particles" aria-hidden="true"></div>
+
+        <!-- Tiny animated arrow at bottom center -->
+        <div class="hero-scroll-arrow" aria-hidden="true">
+          <div class="arrow-line"></div>
+        </div>
+      </section>
+      <!-- ===== CHAPTER 1 — HERO (END) ===== -->
+
+      <!-- ===== CHAPTER 2 START — BURGER SPLIT (FULLSCREEN) ===== -->
+      <section id="layers" class="chapter chapter-layers-split" aria-label="Burger layers animation">
+        <div class="layers-layout">
+          <div class="layers-visual">
+            <canvas id="layers-canvas" aria-label="Burger layers animation" role="img"></canvas>
+          </div>
+        </div>
+
+        <div class="layers-progress-horizontal" aria-hidden="true">
+          <div class="layers-progress-fill-horiz"></div>
+        </div>
+      </section>
+      <!-- ===== CHAPTER 2 END ===== -->
+
+      <!-- STATS START -->
+      <section id="stats" class="chapter-stats" aria-label="Restaurant statistics">
+        <div class="stats-grid" id="stats-grid"></div>
+      </section>
+      <!-- STATS END -->
+
+      <!-- ===== CHAPTER 3 — FIRE / THE SEAR ===== -->
+      <section id="sear" class="chapter chapter-fire" aria-label="Flame-grilled patties revealed by fire">
+        <h2 class="sr-only">Smashed on a roaring grill</h2>
+        <canvas
+          id="fire-canvas"
+          aria-label="Smoke rising into roaring flames revealing flame-grilled burger patties"
+          role="img"
+        ></canvas>
+        <p class="fire-caption">smashed on a roaring grill</p>
+        <div class="fire-progress" aria-hidden="true">
+          <div class="fire-progress-fill"></div>
+        </div>
+      </section>
+      <!-- ===== CHAPTER 3 END ===== -->
+
+      <!-- ===== CHAPTER 3B — BIG BENT MARQUEE ===== -->
+      <section id="marquee" class="chapter chapter-marquee" aria-label="Brand values">
+        <p class="sr-only">Fresh, flame grilled, juicy, handcrafted.</p>
+        <div class="marquee-wrap">
+          <div class="marquee-track">
+            <div class="marquee-row marquee-row-1" aria-hidden="true">
+              <div class="marquee-group">
+                <span class="marquee-word filled">FRESH</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word outlined">FLAME GRILLED</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word filled">JUICY</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word outlined">HANDCRAFTED</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+              </div>
+              <div class="marquee-group">
+                <span class="marquee-word filled">FRESH</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word outlined">FLAME GRILLED</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word filled">JUICY</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word outlined">HANDCRAFTED</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="marquee-row marquee-row-2" aria-hidden="true">
+              <div class="marquee-group">
+                <span class="marquee-word outlined">SMASHED</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word filled">STACKED</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word outlined">MESSY</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word filled">NO SECRETS</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+              </div>
+              <div class="marquee-group">
+                <span class="marquee-word outlined">SMASHED</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word filled">STACKED</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word outlined">MESSY</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+                <span class="marquee-word filled">NO SECRETS</span>
+                <span class="marquee-sep" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== CHAPTER 3B END ===== -->
+
+      <!-- ===== CHAPTER 5 — GALLERY ===== -->
+      <section id="portfolio" aria-label="Burger lineup gallery">
+        <div class="horiz-gallery-wrapper">
+          <div class="gallery-header">
+            <span class="gallery-kicker">05 — the lineup</span>
+            <h2 class="gallery-title">FRESH OFF THE GRILL.</h2>
+          </div>
+
+          <div class="horiz-gallery-strip">
+            <article class="project-wrap">
+              <img src="images/Normal-beef-burger.jpg" alt="Normal Beef Burger" />
+              <div class="project-caption">
+                <span class="project-index">01</span>
+                <h3>Normal Beef Burger</h3>
+              </div>
+            </article>
+
+            <article class="project-wrap">
+              <img src="images/normal-chicken-burger.jpg" alt="Normal Chicken Burger" />
+              <div class="project-caption">
+                <span class="project-index">02</span>
+                <h3>Normal Chicken Burger</h3>
+              </div>
+            </article>
+
+            <article class="project-wrap">
+              <img src="images/double-layer-chicken-burger.jpg" alt="Double Layer Chicken Burger" />
+              <div class="project-caption">
+                <span class="project-index">03</span>
+                <h3>Double Layer Chicken Burger</h3>
+              </div>
+            </article>
+
+            <article class="project-wrap">
+              <img src="images/double-layer-cheese-chicken-burger.jpg" alt="Double Layer Cheese Chicken Burger" />
+              <div class="project-caption">
+                <span class="project-index">04</span>
+                <h3>Double Layer Cheese Chicken Burger</h3>
+              </div>
+            </article>
+
+            <article class="project-wrap">
+              <img src="images/double-layer-cheese-beef-burger.jpg" alt="Double Layer Cheese Beef Burger" />
+              <div class="project-caption">
+                <span class="project-index">05</span>
+                <h3>Double Layer Cheese Beef Burger</h3>
+              </div>
+            </article>
+
+            <article class="project-wrap">
+              <img src="images/spl-chicken-burger.jpg" alt="Spl Chicken Burger" />
+              <div class="project-caption">
+                <span class="project-index">06</span>
+                <h3>Spl Chicken Burger</h3>
+              </div>
+            </article>
+
+            <article class="project-wrap">
+              <img src="images/large-chicken-burger.jpg" alt="Large Chicken Burger" />
+              <div class="project-caption">
+                <span class="project-index">07</span>
+                <h3>Large Chicken Burger</h3>
+              </div>
+            </article>
+
+            <article class="project-wrap">
+              <img src="images/cheese-large-chicken-burger.jpg" alt="Cheese Large Chicken Burger" />
+              <div class="project-caption">
+                <span class="project-index">08</span>
+                <h3>Cheese Large Chicken Burger</h3>
+              </div>
+            </article>
+
+            <article class="project-wrap">
+              <img src="images/pinky-chicken-burger.jpg" alt="Pinky Chicken Burger" />
+              <div class="project-caption">
+                <span class="project-index">09</span>
+                <h3>Pinky Chicken Burger</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="gallery-progress" aria-hidden="true">
+            <div class="gallery-progress-bar">
+              <div class="gallery-progress-fill" id="gallery-progress-fill"></div>
+            </div>
+            <span class="gallery-counter" id="gallery-counter">1 / 9</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CHAPTER 6 — FINAL CTA & FOOTER ===== -->
+      <section id="visit" class="chapter chapter-final" aria-label="Order pickup and restaurant hours">
+        <div class="final-media" aria-hidden="true">
+          <img src="frames/fire/f040.webp" alt="" class="final-bg-img" id="final-bg-img" />
+          <div class="final-duotone"></div>
+          <div class="final-halftone"></div>
+        </div>
+
+        <div class="final-inner">
+          <p class="final-kicker">06 — flame-grilled daily</p>
+          <h2 class="final-title">NOW YOU'RE HUNGRY.</h2>
+          <p class="final-lede">Hot off the grates and stacked to order. Skip the wait and grab your bag straight from the counter.</p>
+          <div class="final-actions">
+            <a href="#hero" class="btn final-cta-btn">Order pickup</a>
+          </div>
+
+          <div class="final-meta">
+            <div class="final-meta-item">
+              <span class="final-meta-label">Hours</span>
+              <span class="final-meta-val">Daily 11:00 – 23:00</span>
+            </div>
+            <div class="final-meta-item">
+              <span class="final-meta-label">Location</span>
+              <span class="final-meta-val">412 Paper Mill Row, Ground Floor</span>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <span class="footer-brand">Burger King</span>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="#hero">Menu</a>
+            <a href="#layers">Layers</a>
+            <a href="#portfolio">Gallery</a>
+          </nav>
+        </footer>
+      </section>
+      <!-- ===== CHAPTER 6 END ===== -->
+
+    </div>
+  </div>
+
+  <!-- GSAP Core + ScrollTrigger + ScrollSmoother -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
